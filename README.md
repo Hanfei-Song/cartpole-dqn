@@ -11,27 +11,6 @@
 - **无探索评估与早停**：定期评估，保存最佳模型，连续达标后提前终止
 - **结果可视化**：训练回报、Huber Loss、Q 均值曲线及渲染 GIF
 
-## 目录结构
-
-```text
-cartpole_dqn/
-├── dqn_core.py          # 超参数、经验回放、Q 网络、动作选择、优化函数、评估函数
-├── train_cartpole.py    # 训练主循环、目标网络同步、早停与模型保存
-└── plot_and_render.py   # 读取训练历史，绘制曲线并渲染 GIF
-```
-
-运行后生成：
-
-```text
-policy_net_best.pt       # 评估回报最优的模型权重
-policy_net_final.pt      # 最后一次训练的模型权重
-train_history.npz        # 回报、Loss、Q 均值、评估记录等训练历史
-fig1_return.png
-fig2_loss.png
-fig3_qvalue.png
-cartpole_agent.gif       # 最优策略渲染动图
-```
-
 ## 环境依赖
 
 ```bash
