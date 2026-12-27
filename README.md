@@ -14,7 +14,7 @@
 ## 目录结构
 
 ```text
-.
+cartpole_dqn/
 ├── dqn_core.py          # 超参数、经验回放、Q 网络、动作选择、优化函数、评估函数
 ├── train_cartpole.py    # 训练主循环、目标网络同步、早停与模型保存
 └── plot_and_render.py   # 读取训练历史，绘制曲线并渲染 GIF
