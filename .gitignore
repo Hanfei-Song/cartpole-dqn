@@ -1,2 +1,11 @@
-.vscode
-__pycache__
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code 本地配置
+.vscode/
+
+# 虚拟环境（如适用）
+.venv/
+venv/
